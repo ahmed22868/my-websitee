@@ -8,27 +8,21 @@
     --surface: #fafcfd;
 }
 
-
 .form-page {
     min-height: 100vh;
     padding: 55px 7%;
     background: #fff;
 }
 
-
-
-
 .form-layout {
     max-width: 1220px;
     min-height: 580px;
     margin: auto;
-
     display: grid;
     grid-template-columns: 1.35fr 0.9fr;
     gap: 54px;
     align-items: center;
 }
-
 
 .form-panel > .brand {
     margin-bottom: 32px;
@@ -48,7 +42,6 @@
 .contact-form label {
     display: grid;
     gap: 10px;
-
     color: #0e2a65;
     font-size: 12px;
     font-weight: 800;
@@ -58,11 +51,9 @@
 .contact-form textarea {
     width: 100%;
     padding: 15px;
-
     border: 0;
     background: #e9ebff;
     color: var(--ink);
-
     font: inherit;
     outline-color: var(--orange);
 }
@@ -76,33 +67,25 @@
     resize: vertical;
 }
 
-
 .contact-form .form-wide {
     grid-column: 1 / -1;
 }
 
-
 .form-submit {
     width: max-content;
     margin: 4px auto 0;
-
     border: 0;
     cursor: pointer;
 }
-
-
 
 .map-panel {
     min-height: 480px;
     position: relative;
     overflow: hidden;
-
     border: 18px solid #fff;
     background: #dfe7ef;
-
     box-shadow: 0 17px 38px #1d2d4519;
 }
-
 
 .map-grid {
     position: absolute;
@@ -133,14 +116,11 @@
         );
 }
 
-
 .street {
     position: absolute;
-
     color: #526879;
     font-size: 11px;
     font-weight: 700;
-
     transform: rotate(-42deg);
 }
 
@@ -159,34 +139,24 @@
     bottom: 17%;
 }
 
-
 .map-pin {
     position: absolute;
-
     top: 49%;
     left: 55%;
-
     color: #ef6247;
     font-size: 33px;
-
     text-shadow: 0 2px 4px #273b4a66;
 }
 
-
 .map-card {
     position: absolute;
-
     top: 20px;
     left: 20px;
-
     display: grid;
     gap: 5px;
-
     padding: 15px;
-
     background: #fff;
     box-shadow: 0 4px 15px #273b4a20;
-
     color: #2b3340;
     font-size: 11px;
 }
@@ -197,34 +167,6 @@
 
 .map-card span {
     color: #eb901e;
-}
-
-
-/* Mobile */
-
-@media (max-width: 760px) {
-
-    .form-page {
-        padding: 28px 20px;
-    }
-
-    .form-layout {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .contact-form {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-form .form-wide {
-        grid-column: auto;
-    }
-
-    .map-panel {
-        min-height: 320px;
-    }
-
 }
 
 .login-page {
@@ -308,7 +250,6 @@
     font-size: 10px;
     color: var(--muted);
 }
-
 
 .eduleb {
     font-family: Arial, sans-serif;
@@ -733,75 +674,6 @@
     color: #737b92;
 }
 
-@media (max-width: 760px) {
-    .ed-header {
-        padding: 0 5%;
-        gap: 14px;
-    }
-
-    .ed-header nav {
-        display: none;
-    }
-
-    .ed-header > div:last-child {
-        margin-left: auto;
-    }
-
-    .ed-hero {
-        min-height: 590px;
-        padding: 25px 8% 0;
-        grid-template-columns: 1fr;
-    }
-
-    .student {
-        height: 290px;
-    }
-
-    .student > img {
-        height: 300px;
-    }
-
-    .ed-stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .ed-section {
-        padding: 50px 8%;
-    }
-
-    .ed-features,
-    .ed-courses {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .ed-about,
-    .contact {
-        grid-template-columns: 1fr;
-    }
-
-    .ed-course-head h2 {
-        font-size: 15px;
-    }
-
-    .ed-footer {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .contact {
-        margin: 20px 5%;
-        padding: 20px;
-    }
-
-    .contact-form {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-form .wide {
-        grid-column: auto;
-    }
-}
-
-
 * {
     box-sizing: border-box;
 }
@@ -822,7 +694,6 @@ img {
     display: block;
     max-width: 100%;
 }
-
 
 header {
     height: 82px;
@@ -902,7 +773,6 @@ nav a:hover::after {
     cursor: pointer;
 }
 
-
 .btn {
     display: inline-block;
     padding: 14px 20px;
@@ -928,8 +798,6 @@ nav a:hover::after {
     transform: translateY(0) scale(0.98);
 }
 
-
-
 .hero {
     min-height: 590px;
     padding: 40px 10% 0;
@@ -940,7 +808,7 @@ nav a:hover::after {
 }
 
 .hero-text {
-    width: 50%;
+    flex: 1 1 0;
     padding-bottom: 45px;
     animation: rise 0.75s ease both;
 }
@@ -1012,9 +880,8 @@ h2 {
     color: var(--ink);
 }
 
-
 .visual {
-    width: 50%;
+    flex: 1 1 0;
     height: 510px;
     position: relative;
     align-self: end;
@@ -1058,7 +925,6 @@ h2 {
     border-style: dashed;
     animation: spin 24s linear infinite;
 }
-
 
 .card {
     position: absolute;
@@ -1145,8 +1011,6 @@ h2 {
     animation: drift 3.3s 0.9s ease-in-out infinite;
 }
 
-
-
 .partners {
     padding: 21px 10%;
     display: flex;
@@ -1155,8 +1019,6 @@ h2 {
     border-bottom: 1px solid var(--line);
     color: #9ba4b2;
 }
-
-
 
 .section {
     padding: 90px 10%;
@@ -1186,8 +1048,6 @@ h2 {
 .title > a:hover {
     text-decoration: underline;
 }
-
-
 
 .paths {
     display: grid;
@@ -1262,7 +1122,6 @@ h2 {
 .paths article:hover a span {
     transform: translateX(4px);
 }
-
 
 .courses {
     background: var(--surface);
@@ -1353,7 +1212,6 @@ h2 {
     transform: translateX(4px);
 }
 
-
 .about {
     display: flex;
     align-items: center;
@@ -1422,9 +1280,6 @@ h2 {
     color: #10a678;
 }
 
-
-/* CTA */
-
 .cta {
     margin: 0 10% 65px;
     padding: 45px 65px;
@@ -1455,20 +1310,141 @@ h2 {
     background: #fff7f2;
 }
 
+.ed-footer-new {
+    background: #f3f4ff;
+    padding-top: 70px;
+    color: #52607a;
+}
 
-.site-footer {
-    padding: 0 10% 30px;
+.footer-container {
+    width: 1050px;
+    margin: auto;
+    padding-bottom: 60px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 70px;
+}
+
+.footer-logo {
     display: flex;
     align-items: center;
-    gap: 22px;
-    color: #8993a3;
+    gap: 10px;
+    color: #182640;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-brand p {
+    max-width: 280px;
+    margin: 20px 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: white;
+    color: #182640;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ed-footer-new h3 {
+    margin: 28px 0 18px;
+    color: #182640;
+    font-size: 16px;
+}
+
+.footer-brand > a:not(.footer-logo):not(.store),
+.footer-links a {
+    display: block;
+    margin-bottom: 13px;
+    color: #52607a;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-brand > a:not(.footer-logo):not(.store):hover,
+.footer-links a:hover {
+    color: #5362e9;
+}
+
+.store {
+    width: 240px;
+    height: 65px;
+    margin-top: 14px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.store-icon {
+    font-size: 24px;
+}
+
+.store > span:last-child {
     font-size: 11px;
 }
 
-.site-footer small {
-    margin-left: auto;
+.store b {
+    font-size: 18px;
 }
 
+.google {
+    background: #5362e9;
+}
+
+.apple {
+    background: #182640;
+}
+
+.footer-contact p {
+    max-width: 280px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    position: relative;
+    padding: 22px 0;
+    border-top: 1px solid #d9dcec;
+    text-align: center;
+    font-size: 12px;
+    color: #52607a;
+}
+
+.back-to-top {
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #5362e9;
+    border-radius: 50%;
+    color: #5362e9;
+    font-size: 20px;
+    text-decoration: none;
+    transform: translateY(-50%);
+}
 
 @keyframes rise {
     from {
@@ -1507,5 +1483,26 @@ h2 {
 
     50% {
         transform: translateY(-6px);
+    }
+}
+
+.section,
+.about,
+.cta,
+.ed-footer-new {
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
